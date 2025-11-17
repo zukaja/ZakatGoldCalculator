@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">ZakatGoldCalculator</string>
+    <string name="copyright">Copyright &#169; 2025 Khadijah</string>
+    <string name="about_text">Zakat Gold Calculator is a simple mobile application designed to help users calculate gold zakat accurately based on gold weight and current market price.</string>
+    <string name="info">Name: Zukhruful Khadijah Amni Binti Jamnul Azhar</string>
+    <string name="info1">Group: RCDCS2405B</string>
+    <string name="info2">Student Number: 2023616434</string>
+    <string name="info3">Programme Code: CDCS240 </string>
+    <string name="dev_info">Developer Info</string>
+
+</resources>
